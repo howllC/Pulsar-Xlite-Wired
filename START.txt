@@ -1,0 +1,14 @@
+XLite | Windows 10/11 x64 | Pulsar Xlite Wired 2021
+.NET Framework 4.8 + Microsoft Edge WebView2 Runtime
+
+Close the original Pulsar utility before applying settings.
+Portable: Extract the ZIP to a writable folder. Keep portable.flag next to XLite.exe.
+Profiles, backups and WebView2 data stay in Data. Close XLite before moving it.
+Setup: Launch from Start. Profiles remain in %LOCALAPPDATA%\XLITE Studio after uninstall.
+Keep Data private. Profiles and macros are stored in plain text.
+
+Ayarları uygulamadan önce Pulsar uygulamasını kapatın.
+Portable: ZIP dosyasını yazılabilir bir klasöre çıkarın. portable.flag dosyasını silmeyin.
+Profiller, yedekler ve WebView2 verileri Data klasöründedir. Taşımadan önce XLite’ı kapatın.
+Kurulum: Başlat menüsünden açın. Kaldırma sonrası profiller %LOCALAPPDATA%\XLITE Studio içinde kalır.
+Data klasörünü paylaşmayın. Profil ve makrolar düz metindir.

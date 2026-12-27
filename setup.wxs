@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+ <Product Id="*" Name="XLite" Language="1033" Version="$(var.Version)" Manufacturer="XLite" UpgradeCode="D7A42E4B-C107-46BD-AB5D-9FCA41CE9842">
+  <Package InstallerVersion="500" Compressed="yes" InstallScope="perUser" InstallPrivileges="limited" Platform="x64"/>
+  <MajorUpgrade DowngradeErrorMessage="A newer version of XLite is already installed."/>
+  <MediaTemplate EmbedCab="yes"/>
+  <Condition Message="XLite requires Windows 10 or later (x64).">Installed OR (VersionNT64 AND WindowsBuild &gt;= 9600)</Condition>
+  <Icon Id="XLite.ico" SourceFile="dist\XLite.ico"/>
+  <Property Id="ARPPRODUCTICON" Value="XLite.ico"/>
+  <Property Id="ARPURLINFOABOUT" Value="https://github.com/howllC/Pulsar-Xlite-Wired"/>
+  <Directory Id="TARGETDIR" Name="SourceDir">
+   <Directory Id="ProgramMenuFolder"/>
+   <Directory Id="LocalAppDataFolder">
+    <Directory Id="ProgramsFolder" Name="Programs">
+     <Directory Id="INSTALLDIR" Name="XLite">
+      <Component Id="Application" Guid="FC3A75EE-3003-448E-A317-C5E206A3C10F" Win64="yes">
+       <RegistryValue Root="HKCU" Key="Software\XLite" Name="Version" Type="string" Value="[ProductVersion]" KeyPath="yes"/>
+       <File Id="App" Source="dist\XLite.exe">
+        <Shortcut Id="Menu" Directory="ProgramMenuFolder" Name="XLite" WorkingDirectory="INSTALLDIR" Icon="XLite.ico" Advertise="no"/>
+       </File>
+       <File Source="dist\XLite.ico"/>
+       <File Source="dist\WebView2Loader.dll"/>
+       <File Source="dist\Microsoft.Web.WebView2.Core.dll"/>
+       <File Source="dist\Microsoft.Web.WebView2.WinForms.dll"/>
+       <File Source="dist\LICENSE.txt"/>
+       <File Source="dist\START.txt"/>
+       <RemoveFolder Id="RemoveXLite" On="uninstall"/>
+      </Component>
+     </Directory>
+    </Directory>
+   </Directory>
+  </Directory>
+  <Feature Id="Main" Title="XLite" Level="1"><ComponentRef Id="Application"/></Feature>
+  <Property Id="WIXUI_INSTALLDIR" Value="INSTALLDIR"/>
+  <UI>
+   <UIRef Id="WixUI_InstallDir"/>
+   <Publish Dialog="WelcomeDlg" Control="Next" Event="NewDialog" Value="InstallDirDlg" Order="5">NOT Installed</Publish>
+   <Publish Dialog="InstallDirDlg" Control="Back" Event="NewDialog" Value="WelcomeDlg" Order="5">1</Publish>
+  </UI>
+ </Product>
+</Wix>

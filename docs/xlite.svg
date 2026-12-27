@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="224" viewBox="0 0 1200 224" role="img" aria-label="XLite — Pulsar Xlite Wired 2021">
+<defs>
+ <linearGradient id="sky" x2="1" y2=".38"><stop stop-color="#f4f8ff"/><stop offset=".65" stop-color="#dcecff"/><stop offset="1" stop-color="#c4dcff"/></linearGradient>
+ <linearGradient id="metal" x2=".25" y2="1"><stop stop-color="#50698e"/><stop offset=".52" stop-color="#a9bcd5"/><stop offset="1" stop-color="white"/></linearGradient>
+ <filter id="soft" x="-40%" y="-40%" width="180%" height="200%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#194c8c" flood-opacity=".27"/></filter>
+ <clipPath id="crop"><rect width="1200" height="224" rx="32"/></clipPath>
+</defs>
+<g clip-path="url(#crop)">
+ <rect width="1200" height="224" fill="url(#sky)"/>
+ <g transform="translate(940 112)" fill="none" stroke="#659cec" stroke-opacity=".45">
+  <circle r="103" fill="#fff" fill-opacity=".34"/><circle r="146"/><circle r="200"/><circle r="264"/><circle r="338"/>
+  <circle r="6" cx="-146" fill="#498df6"/><circle r="5" cx="186" cy="-73.5" fill="white"/>
+  <g transform="rotate(12)" stroke="#365f96" stroke-width="3" stroke-linecap="round" stroke-opacity=".95">
+   <path d="M0 -76V-114 M-51 -23C-56 -59 -32 -77 0 -77S56 -55 51 -19C47 12 62 34 43 59C23 84 -25 84 -44 59C-62 35 -47 11 -51 -23Z" fill="#fff" fill-opacity=".8"/>
+   <path d="M-50 -21Q0 -14 50 -21M0 -77V-18"/><rect x="-7" y="-61" width="14" height="32" rx="7" fill="#548eed"/>
+   <path d="M-18 9L-8 19M-18 26L-8 36M-18 43L-8 53M0 6L10 16M0 23L10 33M0 40L10 50M18 9L28 19M18 26L28 36" stroke="#96b8e7" stroke-width="6"/>
+  </g>
+ </g>
+ <path d="M76 68L157 156M157 68L76 156" stroke="url(#metal)" stroke-width="23" filter="url(#soft)"/>
+ <g font-family="Segoe UI,Arial,sans-serif"><text x="203" y="134" font-size="102" font-weight="700" letter-spacing="-5" fill="#142337">XLite</text><text x="209" y="172" font-size="20" font-weight="600" letter-spacing="3" fill="#42628a">PULSAR XLITE  ·  WIRED 2021</text></g>
+</g></svg>

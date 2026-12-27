@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+ <linearGradient id="shell"><stop stop-color="#94a5bc"/><stop offset=".09" stop-color="#e7eff9"/><stop offset=".24" stop-color="#fff"/><stop offset=".7" stop-color="#f1f6fc"/><stop offset=".94" stop-color="#c5d2e3"/><stop offset="1" stop-color="#8295ac"/></linearGradient>
+ <linearGradient id="top" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <linearGradient id="rubber"><stop stop-color="#202c40"/><stop offset=".48" stop-color="#536177"/><stop offset="1" stop-color="#101a2b"/></linearGradient>
+ <pattern id="slot" width="19" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(-13)"><rect x="1" width="7" height="22" rx="3.5" fill="#536479"/><rect x="1" width="7" height="19" rx="3.5" fill="#233047"/></pattern>
+</defs>
+<path d="M200 0V60" stroke="#92a1b8" stroke-width="9"/><path d="M201 0V60" stroke="#eef4fa" stroke-width="5"/>
+<path d="M200 48C121 48 113 88 121 154C129 211 109 246 109 294C109 355 143 389 199 389C258 389 291 347 287 286C283 228 273 218 279 157C284 99 277 48 200 48Z" fill="url(#shell)" stroke="#859bb6" stroke-width="2"/>
+<path d="M200 49Q113 49 122 152Q200 165 278 152Q287 49 200 49" fill="url(#top)"/>
+<path d="M122 152Q200 165 278 152M200 49V158" fill="none" stroke="#8493a8" stroke-width="2"/>
+<rect x="184" y="73" width="32" height="70" rx="14" fill="#101a29"/><rect x="188" y="78" width="24" height="60" rx="10" fill="url(#rubber)"/>
+<path d="M191 85h18m-18 6h18m-18 6h18m-18 6h18m-18 6h18m-18 6h18m-18 6h18m-18 6h18" stroke="#9aaec7" opacity=".58" stroke-width="2"/>
+<g fill="#fafcff" stroke="#8196b0" stroke-width="2"><rect x="117" y="164" width="10" height="38" rx="4"/><rect x="114" y="207" width="10" height="40" rx="4" transform="rotate(8 119 227)"/></g>
+<path d="M139 192Q200 170 259 192C251 242 276 265 270 314Q261 374 200 375Q121 375 127 287Z" fill="url(#slot)"/>
+<circle cx="200" cy="288" r="23" fill="#f2f7fe"/><path d="M189 276l22 24m0-24-22 24" stroke="#7993b0" stroke-width="6"/>
+</svg>

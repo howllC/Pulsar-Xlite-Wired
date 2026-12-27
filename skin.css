@@ -1,0 +1,42 @@
+html{--bg:#090c12;--line:#242b35;--card:#121720;--blue:#168cff;--txt:#99a8bd;--ink:#f4f7fb;font-family:"Segoe UI",sans-serif}
+body{grid-template-columns:205px 1fr;border:1px solid #303644;overflow:hidden}
+main{height:calc(100vh - 2px);grid-template-rows:80px 1fr 74px}aside{background:#0f131a;padding:0 14px 21px}
+header,footer{background:#0d1119;padding:0 24px}header{padding-right:13px;gap:13px}h1{font-weight:600;font-size:24px}
+.brand{height:80px;margin:0 11px 16px;gap:0}.brand img{width:110px;display:block}.brand small{font-size:10px;letter-spacing:1.9px;font-weight:600;color:#aac0d8;display:block;margin:5px 0 0 4px}
+aside .cap{font-size:10px;color:#8091a9}aside button{border-radius:10px;color:#a5b1c2}
+aside button.sel,.sel{background:#102944;color:#65b7ff;border-color:#1d4267}
+aside button.sel{box-shadow:inset 3px 0 #1794ff}.tail h3{letter-spacing:.4px}.tail small{font-size:11px}
+.win{display:flex;align-items:center;padding-left:8px;margin-left:3px;border-left:1px solid #303744}
+.win button{padding:0;background:none;border:none;width:39px;height:32px;color:#c7d0e0;border-radius:6px}
+.win svg{width:15px;fill:none;stroke:currentColor;stroke-width:1.15}
+.win .close:hover:not(:disabled){background:#c03348}
+#top select{background:#171e29;padding:9px;max-width:156px;font-size:13px}.status{background:#10302b88;border:1px solid #1a423c;padding:5px 10px;border-radius:30px}
+.screen{padding:23px 24px}.layout{gap:18px;grid-template-columns:minmax(280px,.97fr) minmax(340px,1.03fr);min-height:calc(100vh - 202px)!important}
+.card{background:linear-gradient(140deg,#151b25,#11161f);border-radius:19px}
+.visual{background:radial-gradient(ellipse at 50% 48%,#1a4066 0%,#122338 42%,#101925 68%,#101620 90%)}
+.visual:before{background-image:radial-gradient(#9ccaff30 .8px,transparent .9px);background-size:15px 15px}
+.scene{margin:0;min-height:290px}.scene:before{width:82%;border-color:#5eacff30;box-shadow:0 0 0 30px #388cf605,0 0 0 60px #388cf603}.scene:after{border:1px dashed #79b8ff45}
+.mousebox{aspect-ratio:1;height:100%;max-height:min(480px,40vw);transform:translate(-50%,-54%)}
+.mouse{width:100%;height:100%;filter:drop-shadow(0 15px 13px #030812ab);mask-image:linear-gradient(transparent 3%,#000 11%)}
+.device{font-size:25px;letter-spacing:-.65px}.device em{font-style:normal;color:#64b8ff}
+.usb{display:flex;align-items:center;gap:6px;border-radius:22px;color:#c3d7f0;border-color:#304560;background:#1b2b40;padding:6px 10px}.usb svg{width:13px;height:13px}
+.stats{border-radius:13px;background:#090f1999;padding:14px 4px;border:1px solid #26374c}.stats div+div{border-color:#27394e}.stats strong{font-size:21px;line-height:1.15}.stats small{color:#88adcc}.visual .cap{color:#88a2bc;font-size:10px}
+.panel{gap:16px}.count{background:#102b47;color:#69baff;letter-spacing:1px}.hero input{font-size:46px;letter-spacing:-1.6px}.hero button{border-radius:10px;background:#1b2534;color:#7dc4ff}
+.stage{border-color:#293240;background:#181f2b;gap:16px}.stage.on{border-color:#228ef9;background:linear-gradient(95deg,#102c50,#132741);box-shadow:inset 3px 0 #168cff}
+.stage b{font-family:"Segoe UI";font-weight:600;font-variant-numeric:tabular-nums}.stage .badge{color:#74bfff}.toggle:checked,.primary,button.primary,button.primary:hover:not(:disabled){background:#107ff0;border-color:#3796fb}.toggle:disabled{opacity:.8}.slider::-webkit-slider-thumb{background:#078eff}
+#bottom>div{display:flex;align-items:center;gap:7px;font-size:13px}#bottom>div .icon{color:#5cd5b1;width:17px}
+#intro{position:fixed;inset:1px;z-index:20;display:grid;place-items:center;background:radial-gradient(ellipse at 69% 54%,#164778 0,#10253e 29%,#0b1423 50%,#080c13 80%);overflow:hidden;transition:opacity .3s}
+#intro:before{content:"";position:absolute;inset:0;background:radial-gradient(#82baff3b .8px,transparent 1px) 0 0/18px 18px;mask-image:linear-gradient(90deg,transparent 20%,black 80%)}
+#intro.fade{opacity:0;pointer-events:none}
+.splash{position:relative;display:flex;align-items:center;width:84%;max-width:1230px;gap:4%}
+.introText{width:43%;position:relative;z-index:1}.logo{width:128px;display:block;margin-bottom:32px}.introText h2{font-size:clamp(56px,6vw,90px);font-weight:750;line-height:1.03;letter-spacing:-3px}.introText h2 span{display:block;font-weight:300;color:#6cbaff}
+.cover{width:53%;position:relative;isolation:isolate}.cover img{mask-image:linear-gradient(90deg,transparent,#000 12%);width:100%;display:block;filter:drop-shadow(0 35px 22px #0009);animation:appear .48s ease-out both}
+.cover:before,.cover:after{content:"";position:absolute;inset:9%;border:1px solid #5fabfc40;z-index:-1;border-radius:50%}.cover:after{inset:0;border-style:dashed;border-color:#559ade47}
+.track{margin:36px 0 12px;width:240px;height:3px;background:#1e2b3e;border-radius:5px;overflow:hidden}.track:before{content:"";display:block;background:linear-gradient(90deg,#115ce5,#45bfff);height:100%;animation:progress 1.6s ease both;transform-origin:left}
+#intro .win{position:absolute;right:13px;top:22px;border:0}.stamp{position:absolute;bottom:33px;left:8%;right:8%;display:flex;justify-content:space-between;letter-spacing:2px;color:#8498ae;font-size:11px}
+@keyframes appear{from{transform:translateY(18px);opacity:0}}@keyframes progress{from{transform:scaleX(.05)}to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body.busy{pointer-events:auto;opacity:1}body.busy :is(aside,main) :is(button,input,select,textarea){pointer-events:none}body.busy .win button{pointer-events:auto}
+.edg{position:fixed;z-index:30}
+@media(max-width:1080px){body{grid-template-columns:166px 1fr}header{gap:6px;padding:0 8px 0 16px}h1{font-size:21px}#top select{max-width:118px}.win button{width:32px}.screen,footer{padding-left:15px;padding-right:15px}.layout{gap:12px}.stage{gap:9px}aside{padding:0 8px 14px}.brand{margin:0 9px 5px}.brand img{width:93px}.mousebox{max-height:36vw}}
+@media(max-height:750px){main{grid-template-rows:62px 1fr 60px}.layout{min-height:calc(100vh - 148px)!important}.screen{padding-top:12px;padding-bottom:12px}.hero input{font-size:34px}.panel{gap:10px}.brand{height:62px}.stats{padding:9px 0}.scene{min-height:245px}.panel:has(.bind){gap:6px}.bind{padding:6px 9px}}
